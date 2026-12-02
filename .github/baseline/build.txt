@@ -1,2 +1,1 @@
-src/testing/PluginTester.ts:191:7 TS2353
-src/testing/PluginTester.ts:201:7 TS2375
+src/base/BasePlugin.ts:30:3 TS2416
